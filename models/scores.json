@@ -1,0 +1,6 @@
+{
+  "classifier_roc_auc": 0.9927790132639616,
+  "classifier_avg_precision": 0.8253285131237269,
+  "regressor_mae": 34.47866491202135,
+  "regressor_rmse": 45.76401936044853
+}
